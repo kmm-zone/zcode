@@ -14,7 +14,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com",
+    "url": "https://github.com/kmm-zone/zcode",
     "directory": "packages/node"
   },
   "homepage": "https://kmm.zone/zcode",
