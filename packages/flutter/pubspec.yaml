@@ -1,6 +1,7 @@
 name: zcode
 description: Encrypted, PIN-protected, expiring circular codes. Generate and scan zCodes (up to 3,400 bytes) from Flutter, even at an angle.
-version: 2.0.1
+version: 2.0.2
+repository: https://github.com/kmm-zone/zcode/tree/main/packages/flutter
 homepage: https://kmm.zone/zcode
 
 environment:
@@ -11,7 +12,7 @@ dependencies:
   ffi: ^2.1.0
   flutter:
     sdk: flutter
-  zcode_core: ^2.0.1
+  zcode_core: ^2.0.2
 
 dev_dependencies:
   flutter_test:

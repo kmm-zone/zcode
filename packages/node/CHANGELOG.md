@@ -1,8 +1,12 @@
 # Changelog
 
+## 2.0.2
+
+- FIX: Macos framework link issue
+
 ## 2.0.1
 
-- Describe this release here.
+- Version bump to test the publishing flow
 
 ## 2.0.0
 
