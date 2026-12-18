@@ -1,13 +1,18 @@
 {
     "cSpell.words": [
+        "codesign",
         "grayscale",
         "héllo",
         "npmjs",
+        "podspec",
         "pubspec",
         "pycache",
         "pyproject",
+        "returncode",
         "Rgba",
         "RRGGBB",
+        "rstrip",
+        "setdefault",
         "startswith",
         "subn",
         "unbypassable",

@@ -1,6 +1,6 @@
 {
   "name": "@kmm-zone/zcode",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "description": "Encrypted, PIN-protected, expiring circular codes for Node.js, Deno, Bun and browsers. Generate and scan zCodes, styled with colors, gradients and a logo.",
   "keywords": [
     "zcode",
@@ -47,7 +47,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@kmm-zone/zcode_core": "^2.0.3"
+    "@kmm-zone/zcode_core": "^2.0.4"
   },
   "scripts": {
     "build": "node -e \"require('./lib/index.js')\"",
