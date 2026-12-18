@@ -12,6 +12,7 @@
         "subn",
         "unbypassable",
         "undecryptable",
+        "xcframework",
         "zcode"
     ]
 }

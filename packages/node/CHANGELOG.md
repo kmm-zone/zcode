@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.3
+
+- Bug Fixed on `flutter package : macos zcode.xcframework`
+
 ## 2.0.2
 
 - FIX: Macos framework link issue
